@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farm Setup</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<div class="top">🌱 SmartCrop Advisor</div>
+<div id="locationTitle">🌍 Detecting your farm location...</div>
+
+<div id="map"></div>
+
+<div class="panel">
+  <label>🌾 Season</label>
+  <select id="season">
+    <option>Rabi</option>
+    <option>Kharif</option>
+    <option>Zaid</option>
+  </select>
+
+  <label>💰 Budget</label>
+  <select id="budget">
+    <option>Low</option>
+    <option>Medium</option>
+    <option>High</option>
+  </select>
+
+  <label>🌿 Previous Crop</label>
+  <select id="previous">
+    <option>Rice</option>
+    <option>Millets</option>
+    <option>Pulses</option>
+  </select>
+  <label for="risk">⚓Risk Level</label>
+  <select id="risk" name="risk">
+    <option value="" disabled selected>Select Risk Level</option>
+    <option value="low">Low Risk</option>
+    <option value="medium">Medium Risk</option>
+    <option value="high">High Risk</option>
+</select>
+  <button onclick="goRec()">✨ Get Recommendations</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

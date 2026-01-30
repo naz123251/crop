@@ -1,0 +1,164 @@
+/* Farming Theme Background */
+body{
+ margin:0;
+ font-family:'Segoe UI';
+ background:linear-gradient(180deg,#e0f7ff,#fff1dc,#fff9c4);
+}
+
+/* Landing */
+.landing{
+ height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ background:linear-gradient(180deg,#b3e5ff,#ffe0c3,#fff7b2);
+}
+
+.landing-box{
+ background:white;
+ padding:50px;
+ border-radius:30px;
+ text-align:center;
+ box-shadow:0 20px 40px rgba(255,153,102,0.4);
+ animation:pop 1s;
+}
+
+.arrow{
+ font-size:40px;
+ cursor:pointer;
+ animation:bounce 1s infinite;
+ color:#ff8c42;
+}
+
+/* HEADER (changed) */
+.top{
+ background:linear-gradient(90deg,#3bb3ff,#7fd3ff,#ffc8a2);
+ padding:18px;
+ color:#033f63;
+ text-align:center;
+ font-size:22px;
+ font-weight:bold;
+ border-radius:0 0 25px 25px;
+ box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+#locationTitle{
+    text-align:center;
+    font-size:22px;
+    padding:15px;
+    background:linear-gradient(45deg,#ffeaa7,#fab1a0);
+    color:#2d3436;
+    font-weight:bold;
+    border-bottom:3px solid #fdcb6e;
+    animation:slide 1s ease;
+}
+
+@keyframes slide{
+    from{opacity:0; transform:translateY(-20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+/* Map (unchanged) */
+#map{
+ height:280px;
+ margin:15px;
+ border-radius:25px;
+ box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Panel (unchanged) */
+.panel{
+ background:white;
+ margin:15px;
+ padding:25px;
+ border-radius:30px;
+ box-shadow:0 20px 40px rgba(8, 249, 249, 0.3);
+}
+
+/* Inputs (unchanged) */
+select,button{
+ width:100%;
+ padding:14px;
+ border-radius:15px;
+ margin-bottom:15px;
+ border:none;
+ background:#fff6cc;
+}
+
+/* BUTTON (changed) */
+button{
+ background:linear-gradient(135deg,#66ccff,#ffc8a2);
+ color:#033f63;
+ font-weight:bold;
+ cursor:pointer;
+ box-shadow:0 10px 25px rgba(0,0,0,0.2);
+ transition:0.4s;
+}
+
+button:hover{
+ background:linear-gradient(135deg,#ffc8a2,#66ccff);
+ transform:scale(1.05);
+}
+
+/* Timeline (unchanged) */
+.timeline{
+ display:flex;
+ gap:20px;
+ padding:20px;
+ background:linear-gradient(90deg,#e0f7ff,hsl(164, 100%, 90%),hsl(196, 100%, 90%));
+ border-radius:25px;
+ margin:15px;
+}
+
+.box{
+ flex:1;
+ padding:25px;
+ border-radius:25px;
+ text-align:center;
+ box-shadow:0 15px 30px rgba(0,0,0,0.15);
+ transition:0.4s;
+}
+
+.box:nth-child(1){ background:linear-gradient(135deg,#b2f7ef,#fef9c3);}
+.box:nth-child(2){ background:linear-gradient(135deg,#ffd6e0,#d0f4ff);}
+.box:nth-child(3){ background:linear-gradient(135deg,#ffe5b4,#caffbf);}
+
+.box:hover{
+ transform:translateY(-10px) scale(1.05);
+}
+
+/* Crops (unchanged) */
+.crop-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+ gap:15px;
+ padding:20px;
+}
+
+.crop{
+ border-radius:25px;
+ overflow:hidden;
+ background:linear-gradient(135deg,#fff6cc,#ffd9b3);
+ box-shadow:0 15px 30px rgba(0,0,0,0.15);
+ transition:0.4s;
+}
+
+.crop:nth-child(2n){ background:linear-gradient(135deg,#d0f4ff,#ffd6e0);}
+.crop:nth-child(3n){ background:linear-gradient(135deg,#caffbf,#ffe5b4);}
+
+.crop:hover{
+ transform:translateY(-12px) scale(1.05);
+}
+
+.crop img{
+ width:100%;
+ height:120px;
+ object-fit:cover;
+}
+
+/* Animations */
+@keyframes bounce{
+ 50%{transform:translateY(-10px);}
+}
+@keyframes pop{
+ from{opacity:0; transform:scale(0.8);}
+ to{opacity:1; transform:scale(1);}
+}
